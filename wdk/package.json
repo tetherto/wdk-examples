@@ -17,8 +17,8 @@
     "@tetherto/wdk": "^1.0.0-beta.10",
     "@tetherto/wdk-wallet": "1.0.0-beta.9",
     "@tetherto/wdk-wallet-solana": "^1.0.0-beta.9",
-    "@tetherto/wdk-wallet-ton": "^1.0.0-beta.9",
-    "@tetherto/wdk-wallet-tron": "^1.0.0-beta.5"
+    "@tetherto/wdk-wallet-ton": "^1.0.0-beta.20",
+    "@tetherto/wdk-wallet-tron": "^1.0.0-beta.19"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
