@@ -1,6 +1,6 @@
 # WalletConnect WalletKit Example
 
-Example integrating [Reown WalletKit](https://docs.reown.com/walletkit/overview)
+Example integrating [Reown WalletKit](https://docs.walletconnect.com/wallets)
 with [WDK](https://docs.wdk.tether.io/) to answer WalletConnect signing requests.
 A self-contained script runs an in-process dApp and wallet, pairs them over the
 WalletConnect relay, and exercises EVM + Solana message signing.
