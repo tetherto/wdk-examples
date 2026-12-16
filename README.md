@@ -20,6 +20,12 @@ Each folder contains small runnable examples for one WDK package or integration.
 
 - Node.js ^22.23.4, ^24.22.1 or >=26.12.1 (the oldest versions the current @tetherto packages and their dependencies support, e.g. tronweb 6.5.2 in wallet-tron)
 
+## Starters and Templates
+
+| Starter | Stack | Description |
+|---------|-------|-------------|
+| [Browser Extension Wallet Starter](https://github.com/OxFrancesco/wdk-browser-extension-starter) | WXT, React, TypeScript, Chrome Manifest V3 | Chrome and Brave wallet extension starter with encrypted vault storage, multi-wallet and multi-account flows, address validation, send/receive UI, and browser E2E coverage |
+
 ## Run
 
 **1. Install root dependencies and set up the environment:**
