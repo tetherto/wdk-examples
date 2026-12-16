@@ -17,7 +17,7 @@
     "example:memory-management": "tsx memory-management.ts"
   },
   "dependencies": {
-    "@tetherto/wdk-wallet-evm": "^1.0.0-beta.13"
+    "@tetherto/wdk-wallet-evm": "^1.0.0-beta.29"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

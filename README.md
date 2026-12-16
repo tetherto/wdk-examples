@@ -16,6 +16,10 @@ Each folder contains small runnable examples for one WDK package or integration.
 | [wallet-tron](./wallet-tron/) | `@tetherto/wdk-wallet-tron` | TRON wallets, balances, transactions, TRC20 tokens, signing, and fees |
 | [walletconnect-walletkit](./walletconnect-walletkit/) | `@reown/walletkit` + WDK | Self-contained dApp ↔ wallet signing flow |
 
+## Requirements
+
+- Node.js ^22.23.4, ^24.22.1 or >=26.12.1 (the oldest versions the current @tetherto packages and their dependencies support, e.g. tronweb 6.5.2 in wallet-tron)
+
 ## Run
 
 **1. Install root dependencies and set up the environment:**
